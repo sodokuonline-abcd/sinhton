@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Horror Jurassic Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="ui">
+❤️ <span id="lives">5</span><br>
+🍖 <span id="hunger">100</span><br>
+🎒 <span id="bag">Trống</span><br>
+🌙 <span id="time">Ngày</span><br>
+
+<button onclick="useSleep()">💤 Sleep</button>
+<button onclick="useFire()">🔥 Lửa</button>
+<button onclick="buildHouse()">🏠 Nhà</button>
+<button onclick="buildBed()">🛏️ Giường</button>
+</div>
+
+<audio id="bgm" loop>
+<source src="https://cdn.pixabay.com/audio/2022/03/15/audio_7c8fa4a.mp3">
+</audio>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
